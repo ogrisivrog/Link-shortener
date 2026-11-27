@@ -1,0 +1,16 @@
+
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+
+# Local user data
+.user-id
+data/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
